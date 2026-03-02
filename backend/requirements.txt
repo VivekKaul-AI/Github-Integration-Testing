@@ -1,0 +1,3 @@
+Flask
+# Add marshmallow for input validation (optional, recommended)
+marshmallow
